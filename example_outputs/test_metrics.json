@@ -1,0 +1,76 @@
+{
+  "n_samples": 800,
+  "occluded_fraction": 0.4712499976158142,
+  "classification": {
+    "accuracy": 0.9775,
+    "accuracy_clean": 1.0,
+    "accuracy_occluded": 0.9522546419098143,
+    "macro_f1": 0.9774758302603211
+  },
+  "occlusion_default_threshold": {
+    "threshold": 0.5,
+    "precision": 1.0,
+    "recall": 0.8753315649867374,
+    "f1": 0.9335219236209336,
+    "false_negative_rate": 0.1246684350132626,
+    "false_positive_rate": 0.0,
+    "roc_auc": 0.9966326165885959,
+    "average_precision": 0.9972228297602219,
+    "confusion_matrix": {
+      "tn": 423,
+      "fp": 0,
+      "fn": 47,
+      "tp": 330
+    }
+  },
+  "occlusion_safety_threshold": {
+    "threshold": 0.06944076716899872,
+    "precision": 0.989247311827957,
+    "recall": 0.9761273209549072,
+    "f1": 0.9826435246995995,
+    "false_negative_rate": 0.023872679045092837,
+    "false_positive_rate": 0.009456264775413711,
+    "roc_auc": 0.9966326165885959,
+    "average_precision": 0.9972228297602219,
+    "confusion_matrix": {
+      "tn": 419,
+      "fp": 4,
+      "fn": 9,
+      "tp": 368
+    }
+  },
+  "safety_recall_breakdown": {
+    "by_occluder": {
+      "leaf": {
+        "n": 103,
+        "recall": 0.9611650485436893
+      },
+      "mud": {
+        "n": 104,
+        "recall": 1.0
+      },
+      "graffiti": {
+        "n": 84,
+        "recall": 0.9404761904761905
+      },
+      "sticker": {
+        "n": 86,
+        "recall": 1.0
+      }
+    },
+    "by_coverage": {
+      "0.05-0.15": {
+        "n": 154,
+        "recall": 0.9415584415584416
+      },
+      "0.15-0.30": {
+        "n": 190,
+        "recall": 1.0
+      },
+      "0.30-1.00": {
+        "n": 33,
+        "recall": 1.0
+      }
+    }
+  }
+}
